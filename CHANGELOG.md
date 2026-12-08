@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Docs: trademark notice for the MBTA (no logo: the MBTA terms and the API licence forbid it)
@@ -42,6 +44,7 @@ the notes of the version's GitHub Release.
 - Nothing published from a failed, unreadable or stale answer, nor from an answer dated more than 5 minutes away
   from the local clock, nor "no departure" for a stop the MBTA has not confirmed.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-mbta/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-mbta/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-mbta/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-mbta/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-mbta/releases/tag/v0.1.1
