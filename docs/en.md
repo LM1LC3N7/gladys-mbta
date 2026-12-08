@@ -158,3 +158,5 @@ and a failed stop check never holds the alerts.
   [MassDOT Developers License Agreement](https://cdn.mbta.com/sites/default/files/2023-08/mbta-massdot-develop-license-agreement.pdf). MassDOT makes no warranty
   on the data, nor does this integration.
 - Integration code: Apache 2.0 licence.
+
+MBTA and its logo are trademarks of the Massachusetts Bay Transportation Authority.

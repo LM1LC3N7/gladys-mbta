@@ -40,3 +40,5 @@ are in `test/fixtures/`, and the real-clock test serves answers from a local HTT
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+MBTA and its logo are trademarks of the Massachusetts Bay Transportation Authority.

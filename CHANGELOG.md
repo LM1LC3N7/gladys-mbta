@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: trademark notice for the MBTA (no logo: the MBTA terms and the API licence forbid it)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

@@ -107,3 +107,4 @@
 - n5/n6: tests for the 200-entry trigger memory cap (N16) and the `isCreated` guard in onAlerts (S13c).
 - n7: trigger memory is in-process only (documented).
 - Later: numeric counters "departures within 5 / 15 min" for scenes.
+- 2026-12-08 — Logo: forbidden; the MBTA terms (https://www.mbta.com/policies/terms-use) reserve the logos to the MBTA for personal non-commercial use unless authorised in writing, and the API licence (§4.1, see THIRD_PARTY_NOTICES.md) allows no MBTA logo; holder read on the terms page: Massachusetts Bay Transportation Authority. No logo, notice added.

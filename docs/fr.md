@@ -162,3 +162,5 @@ et une vérification des arrêts en échec ne retient jamais les alertes.
   [MassDOT Developers License Agreement](https://cdn.mbta.com/sites/default/files/2023-08/mbta-massdot-develop-license-agreement.pdf). MassDOT ne donne aucune
   garantie sur les données, cette intégration non plus.
 - Code de l'intégration : licence Apache 2.0.
+
+MBTA et son logo sont des marques de la Massachusetts Bay Transportation Authority. Cette intégration est non officielle, sans lien avec la Massachusetts Bay Transportation Authority ni approuvée par elle.
